@@ -7,3 +7,4 @@
 [Dndbeyond.com](dndbeyond.com), 4.5.2018
 [https://i.pinimg.com/originals/ab/3e/df/ab3edf2a0302e3c582b81bc3f24297c2.png](Figther mynd), 4.5.2018
 [https://i.pinimg.com/originals/3d/c2/04/3dc204622136434012e4dba8285ea758.jpg](Druid Mynd)
+https://www.w3schools.com/html/tryit.asp?filename=tryhtml_layout_float  
