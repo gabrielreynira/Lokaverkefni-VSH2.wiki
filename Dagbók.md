@@ -6,4 +6,8 @@
 
 02.4.2018 - Í dag var unniđ gagnvart einum af greinunum um mismunandi klassana og náđist ađ fullklára eina af þeim greinum og uploada í repositoríiđ
 
-04.5.2018 - unnum að síðunni
+04.5.2018 - Héldum áfram með síðuna sjálfa og kláruðum 2 greinar í viðbót.
+
+09.5.2018 - Héldum áfram með síðuna og kláruðum hana
+
+13.5.2018 - Kláruðum síðustu greinina og kláruðum Github hlutina. Erum að lenda í vandræðum með að fá Github Pages að virka
