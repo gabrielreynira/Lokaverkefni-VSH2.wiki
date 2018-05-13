@@ -1,5 +1,5 @@
 ### Kynningar
-Ég heiti Gabríel.Ég er ótrúleg manneskju baun.
+Við erum Gabríel og Sigurður og ákvaðum að hafa vefsíðuna um Dungeons and Dragons(D&D) 5th edition, þar sem það er frjálst val og þetta var eitthvað sem okkur fannst báðum áhugavert að fjalla um.
 
 ### Vinnuferlið
 27.4.2018 - Í dag vorum við að mestu leyti að koma með hugmyndir fyrir um hvað vefsíðan ætti að vera um og enduðum á ákvörðuninni að gera hana um D&D. Einnig kláruðum við firmamerkið fyrir síðuna, byrjuðum á verkefnaáætluninni, kláruðum README.md og byrjuðum á html.
