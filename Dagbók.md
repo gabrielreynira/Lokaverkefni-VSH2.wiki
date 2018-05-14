@@ -10,4 +10,4 @@ Við erum Gabríel og Sigurður og ákvaðum að hafa vefsíðuna um Dungeons an
 
 09.05.2018 - Héldum áfram með síðuna og kláruðum hana
 
-13.05.2018 - Kláruðum síðustu greinina og kláruðum Github hlutina. Erum að lenda í vandræðum með að fá Github Pages að virka
+13.05.2018 - Kláruðum síðustu greinina og kláruðum Github hlutina. 
