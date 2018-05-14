@@ -17,4 +17,4 @@ Don't Stop Thinking. (2017, ágúst). D&D 5e Fighter Class Guide ~ Direct the Po
 
 Marek Polakovic. (e.d.). Fire. _thenounproject.com._ Sótt 27.04.2018 af [https://thenounproject.com/marekpolakovic/uploads/?i=357607](https://thenounproject.com/marekpolakovic/uploads/?i=357607)  
 
-Heimildir eru samkvæmt sjöttu útgáfu APA heimildaskráningarkerfisins. Betri upplýsingar má finna [hér.](http://mk.is/images/stories/skjol/bokasafn/heimildir_7_11_12.pdf)
+Heimildir eru skráðar samkvæmt sjöttu útgáfu APA heimildaskráningarkerfisins. Betri upplýsingar má finna [hér.](http://mk.is/images/stories/skjol/bokasafn/heimildir_7_11_12.pdf)
